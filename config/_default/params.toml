@@ -8,7 +8,7 @@ rssFullContent = true
 [sidebar]
     emoji = ""
     subtitle = "PhD student · Université Paris Dauphine–PSL"
-    avatar = "img/profile-caption.png"
+    avatar = "img/profile-satyajit-ray.png"
 [article]
     headingAnchor = true
     math = false
