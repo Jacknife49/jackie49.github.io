@@ -26,7 +26,7 @@
     identifier = "cv"
     name = "CV"
     weight = 5
-    url = "https://drive.google.com/file/d/1xLhM98zQySqudbaov39FLznZWw3erled/view?usp=sharing"
+    url = "https://drive.google.com/file/d/1_BsRsZYmFUzVy719KHfNI7hjQRIhNC81/view"
     [main.params]
         icon = "file-cv"
         newTab = true

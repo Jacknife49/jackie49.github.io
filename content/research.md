@@ -27,9 +27,10 @@ Together with **Edwige Cyffers and Yann Chevaleyre**, I introduced a model of pe
 
 **[Performative Privacy: When Differential Privacy Maximizes Utility](https://arxiv.org/abs/2608.28198)**  
 **Uddalak Mukherjee**, Edwige Cyffers, and Yann Chevaleyre  
-**Accepted at the NeurIPS 2026 AI4Good Workshop.**
+**Accepted at ICLR 2027.**  
+An earlier version was accepted at the **NeurIPS 2026 AI4Good Workshop**.
 
-[Read the paper on arXiv →](https://arxiv.org/abs/2608.28198)
+[OpenReview discussion →](https://openreview.net/forum?id=OBaXUJDxsu) · [Read the paper on arXiv →](https://arxiv.org/abs/2608.28198)
 
 ## Performative Reinforcement Learning
 
