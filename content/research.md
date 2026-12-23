@@ -31,6 +31,12 @@ Together with **Edwige Cyffers and Yann Chevaleyre**, I introduced a model of pe
 
 [OpenReview discussion →](https://openreview.net/forum?id=OBaXUJDxsu) · [Read the paper on arXiv →](https://arxiv.org/abs/2608.28198)
 
+I previously presented this work at **EuroTDP 2026 in Vienna** and at the **NeurIPS 2026 AI4Good Workshop in Paris**.
+
+### Acknowledgements
+
+I am grateful to **Edwige Cyffers** and **Yann Chevaleyre** for their guidance, support, and collaboration throughout this project. I also thank **ACMU, Indian Statistical Institute, Kolkata**, for financially supporting me through much of this project before my PhD officially began.
+
 ## Performative Reinforcement Learning
 
 Performative reinforcement learning studies agents whose deployed policies reshape the environments they learn from.  
